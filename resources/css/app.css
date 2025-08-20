@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optimized Print Styles */
+
+:root {
+    --sb-track-color: #5f6e75;
+    --sb-thumb-color: #3b7ac2;
+    --sb-size: 10px;
+}
+
+.assistance-container {
+    width: 21.6cm;
+    min-height: 33cm;
+    margin: 1rem auto;
+    padding: 1cm;
+    border: 1px solid #000;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+}
+
+.assistance-header {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    padding-top: 0;
+}
+
+.university-logo {
+    width: 140px;
+    height: 140px;
+    margin-right: 15px;
+    object-fit: contain;
+}
+
+.assistance-info {
+    border: 2px solid #000;
+    padding: 8px 12px;
+    width: 70%;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-top: 0;
+}
+
+.assistance-info p {
+    margin: 4px 0;
+    line-height: 1.4;
+}
+
+.assistance-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.assistance-table th,
+.assistance-table td {
+    border: 1px solid black;
+    padding: 4px 6px;
+}
+
+.assistance-table th {
+    background-color: #f2f2f2;
+    text-align: center;
+    font-size: 14px;
+}
+
+.col-number {
+    width: 5% !important;
+    max-width: 5% !important;
+}
+
+.col-id {
+    width: 18% !important;
+    max-width: 18% !important;
+}
+
+.col-name {
+    width: 50% !important;
+    max-width: 50% !important;
+}
+
+.col-asistencia {
+    width: 8% !important;
+    max-width: 8% !important;
+}
+
+.print-button-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.print-button {
+    padding: 8px 16px;
+    background: #3b7ac2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+@media print {
+    @page {
+        size: 21.6cm 33cm;
+        margin: 1cm;
+        marks: none;
+    }
+
+    body {
+        padding: 0 !important;
+        margin: 0 !important;
+        background: white !important;
+    }
+
+    .assistance-container {
+        width: 19.6cm !important;
+        height: 100% !important;
+        padding: 0.5cm !important;
+        margin: 0 !important;
+        border: none !important;
+        box-shadow: none !important;
+        font-size: 12px !important;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+
+    @page {
+        marks: none;
+        size: auto;
+    }
+
+    .assistance-header .assistance-header {
+        margin-bottom: 5px !important;
+        padding-top: 0 !important;
+    }
+
+    .university-logo {
+        width: 120px !important;
+        height: 120px !important;
+    }
+
+    .assistance-info {
+        padding: 5px 10px !important;
+        font-size: 12px !important;
+        border: 2px solid #000 !important;
+    }
+
+    .assistance-table {
+        font-size: 10px !important;
+        margin-top: 5px !important;
+        border-collapse: collapse !important;
+        border: 1px solid #000 !important;
+        width: 100% !important;
+    }
+
+    .assistance-table th,
+    .assistance-table td {
+        padding: 3px 5px !important;
+        border: 1px solid #000 !important;
+    }
+}
+
+.dark-table .ant-table-thead > tr > th {
+    background-color: #1f1f1f !important;
+    color: #ffffff !important;
+}
+
+.dark-table .ant-table-tbody > tr > td {
+    background-color: #1f1f1f !important;
+    color: #ffffff !important;
+}
+
+.dark-select .ant-select-selector {
+    background-color: #1f1f1f !important;
+    color: #ffffff !important;
+    border-color: #303030 !important;
+}
+
+.dark-select .ant-select-arrow {
+    color: #ffffff !important;
+}
+
+.dark-select .ant-select-item-option {
+    background-color: #1f1f1f !important;
+    color: #ffffff !important;
+}

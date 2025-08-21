@@ -52,8 +52,9 @@ class UsuarioController extends Controller
             ]);
         }
 
+
         $mensaje = match ($estado) {
-            2 => 'Contraseña incorrecta',
+            '2' => 'Contraseña incorrecta',
             default => 'Usuario no encontrado',
         };
 

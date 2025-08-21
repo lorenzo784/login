@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { router } from "@inertiajs/react";
+import { Link, router } from "@inertiajs/react";
 
 export default function Registrar({ mensaje, errors }) {
     const [email, setEmail] = useState("");
@@ -21,6 +21,7 @@ export default function Registrar({ mensaje, errors }) {
     return (
         <div className="flex items-center justify-center min-h-screen bg-green-900">
             <div className="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+                <Link href="/" className="text-green-700 hover:underline mb-4 block text-center">Cerrar Sesión</Link>
                 <h2 className="text-2xl font-bold mb-6 text-center text-green-900">
                     Registrar Usuario
                 </h2>
